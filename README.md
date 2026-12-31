@@ -1,22 +1,41 @@
-# 轻域 Qingyu
+# 轻域 4.0
 
-轻域是 Windows 个人桌面工作区。平时在托盘运行，需要时用快捷键呼出菜单或搜索，便签和其他选定的挂件可独立留在桌面。
+**[下载 Windows x64 正式版](https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.0/Qingyu-4.0.0-win-x64.zip)** · [SHA-256 校验文件](https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.0/Qingyu-4.0.0-win-x64.zip.sha256) · [使用说明](使用说明.md) · [发布说明](https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.0)
 
-[下载 R146 · Windows x64 预览版](https://github.com/NOXEVYR/qingyu-releases/releases/download/v0.3.146-preview/Qingyu-R146-win-x64.zip) · [版本说明与校验文件](https://github.com/NOXEVYR/qingyu-releases/releases/tag/v0.3.146-preview)
+轻域（Qingyu）把常用工具放到 Windows 桌面上。按下 **Alt + Q**，常用应用、文件夹和桌面挂件在手边展开。再按一次，收起主环，继续刚才的工作。
 
-## 首次使用
+![轻域 4.0 玻璃主环，左侧是时钟与专注计时，右侧是可自定义的九宫格](https://raw.githubusercontent.com/NOXEVYR/NOXEVYR.github.io/69dc4aecc852b122bbee5166e9b12e907bcf37be/public/assets/previews/qingyu-4-ring-9d3dd322a8e0.webp)
 
-完整解压到可写的本地目录，双击「轻域 R146.exe」。再次双击或点击托盘图标打开控制台，在「智能菜单」中设置自己的呼出键。[安装要求与操作说明](使用说明.md)
+## 第一次使用
 
-## 常用操作
+1. 下载 ZIP（约 70.5 MiB），完整解压到一个新文件夹。
+2. 打开其中的 `轻域` 文件夹，双击 **`轻域星渊.exe`**。
+3. 右键单击系统托盘里的轻域图标，查看当前快捷键，或进入「更多设置」。
 
-- 快捷键展开多级菜单。方向键选择，Esc 逐级返回，再次呼出可收起整层。
-- 在「应用与搜索」输入本机文件名。Enter 打开结果，Ctrl+Enter 在资源管理器中定位。固定盘名称索引会在首次输入时建立，可随时暂停。
-- 在挂件库编辑便签、天气、音频频谱或常用入口。各个挂件可以移动、锁定、隐藏、找回，也可以设为仅在呼出菜单时显示。
-- 把同一项工作用到的窗口编成一组，一起切换、最小化、恢复，或启用联动拖动。
+支持 Windows 10（2004 或更高版本）和 Windows 11 的 x64 系统。已包含 .NET 8 桌面运行时。程序未签名，建议先[核对下载包](使用说明.md#下载与校验)。
 
-![轻域的三级呼出菜单，使用示例数据和原创背景](images/qingyu-menu.png)
+## 三个常用快捷键
 
-![控制台中的内建搜索入口](images/qingyu-console.png)
+| 首选快捷键 | 打开 | 可以试试 |
+| --- | --- | --- |
+| **Alt + Q** | 主环 | 右键修改九宫格入口，双击圆心切换玻璃与星空 |
+| **Alt + W** | 快捷搜索 | 输入应用简称、拼音或部分文件名，按回车打开选中项 |
+| **Alt + G** | 窗口组 | 点击「桌面选窗」，把文件夹和编辑器绑在一起，整组拖动、最小化或还原 |
 
-此仓库用于发布预览版程序及文档。程序包附带第三方组件声明。
+快捷键被占用时，轻域会尝试备用组合。以托盘右键菜单显示为准，可在「更多设置 → 快捷键」中更改。
+
+## 做成自己的桌面
+
+- 把项目文件夹、常用程序或文件放进九宫格。也可以让自己的 AI 助手生成草案，先预览差异，再决定是否应用。
+- 选择随主环出现的时钟、专注计时和系统监控。喜欢星空时，可以在星潮、星图、日冕和经典星轨之间切换。
+
+<details>
+<summary>查看星潮与样式切换菜单</summary>
+
+![轻域 4.0 星潮主环与四种星空样式，使用自绘示例背景](https://raw.githubusercontent.com/NOXEVYR/NOXEVYR.github.io/69dc4aecc852b122bbee5166e9b12e907bcf37be/public/assets/previews/qingyu-4-stars-cae1ad3d6d60.webp)
+
+</details>
+
+[产品主页](https://noxevyr.github.io/projects/qingyu.html) · [窗口组操作](使用说明.md#窗口组) · [升级与回退](使用说明.md#升级与回退) · [历史版本](https://github.com/NOXEVYR/qingyu-releases/releases)
+
+本仓库提供程序下载和使用文档。请下载上方的 Windows x64 压缩包，GitHub 自动生成的 Source code 只包含本仓库的文档和配图。
