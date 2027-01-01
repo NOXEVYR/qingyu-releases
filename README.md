@@ -1,10 +1,16 @@
-# 轻域 4.0
+# 轻域 4.0.1
 
-**[下载 Windows x64 正式版](https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.0/Qingyu-4.0.0-win-x64.zip)** · [SHA-256 校验文件](https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.0/Qingyu-4.0.0-win-x64.zip.sha256) · [使用说明](使用说明.md) · [发布说明](https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.0)
+**[下载轻域 4.0.1 · Windows x64](https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.1/Qingyu-4.0.1-win-x64.zip)** · [SHA-256 校验文件](https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.1/Qingyu-4.0.1-win-x64.zip.sha256) · [使用说明](使用说明.md) · [发布说明](https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.1)
 
 轻域（Qingyu）把常用工具放到 Windows 桌面上。按下 **Alt + Q**，常用应用、文件夹和桌面挂件在手边展开。再按一次，收起主环，继续刚才的工作。
 
-![轻域 4.0 玻璃主环，左侧是时钟与专注计时，右侧是可自定义的九宫格](https://raw.githubusercontent.com/NOXEVYR/NOXEVYR.github.io/69dc4aecc852b122bbee5166e9b12e907bcf37be/public/assets/previews/qingyu-4-ring-9d3dd322a8e0.webp)
+![轻域 4.0.0 界面示例，玻璃主环，左侧是时钟与专注计时，右侧是可自定义的九宫格](https://raw.githubusercontent.com/NOXEVYR/NOXEVYR.github.io/69dc4aecc852b122bbee5166e9b12e907bcf37be/public/assets/previews/qingyu-4-ring-9d3dd322a8e0.webp)
+
+## 4.0.1 更新
+
+修复了轻域驻留托盘后，再次双击程序可能因图形资源失效而退出的问题。连续打开时会合并等待中的唤醒请求。
+
+使用 4.0.0 的用户建议[升级到 4.0.1](使用说明.md#升级与回退)。请先退出旧版，再运行新目录中的程序，并检查桌面快捷方式和开机自启指向的目录。
 
 ## 第一次使用
 
@@ -32,7 +38,7 @@
 <details>
 <summary>查看星潮与样式切换菜单</summary>
 
-![轻域 4.0 星潮主环与四种星空样式，使用自绘示例背景](https://raw.githubusercontent.com/NOXEVYR/NOXEVYR.github.io/69dc4aecc852b122bbee5166e9b12e907bcf37be/public/assets/previews/qingyu-4-stars-cae1ad3d6d60.webp)
+![轻域 4.0.0 界面示例，星潮主环与四种星空样式，使用自绘示例背景](https://raw.githubusercontent.com/NOXEVYR/NOXEVYR.github.io/69dc4aecc852b122bbee5166e9b12e907bcf37be/public/assets/previews/qingyu-4-stars-cae1ad3d6d60.webp)
 
 </details>
 
